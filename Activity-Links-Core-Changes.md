@@ -81,8 +81,4 @@ ADD:
         require_once $CFG->dirroot . '/blocks/gradetracker/hook.php';
         \gt_mod_hook_process($turnitintooltwo->coursemodule, \gt_get_course($turnitintooltwo->course));
         /********************** End of BedCollCoreChange ***********************/
-***
 
-***
-
-***
