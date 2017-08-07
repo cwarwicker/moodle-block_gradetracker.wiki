@@ -6,11 +6,9 @@ In order to create criteria/activity links during the assignment creation proces
 
 **Assignments**
 
-FILE: /mod/assign/mod_form.php
-
-LINE: 191 (just before the line which says "$this->standard_grading_coursemodule_elements()"
-
-ADD:
+FILE: /mod/assign/mod_form.php 
+LINE: 191 (just before the line which says "$this->standard_grading_coursemodule_elements()" 
+ADD: 
 
         /********************** >>BedCollCore Change ***********************/
         require_once $CFG->dirroot . '/blocks/gradetracker/hook.php';
