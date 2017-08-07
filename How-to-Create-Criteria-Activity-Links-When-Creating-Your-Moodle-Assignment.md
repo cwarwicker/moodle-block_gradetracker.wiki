@@ -1,13 +1,16 @@
-# MOODLE 3.3
+## Moodle 3.3 - How to Create Criteria Activity Links When Creating Your Moodle Assignment
 
 In order to create criteria/activity links during the assignment creation process (and bypass the extra step of having to create the assignment first, then create the links), you will need to make some changes to your Moodle code, as described below:
 
 **The following should work for Moodle 3.3. If you are using a different version and there is not a wiki page for that version, or else, get in touch and I will update the Wiki with one for that version.**
 
+
 **Assignments**
 
 FILE: /mod/assign/mod_form.php 
+
 LINE: 191 (just before the line which says "$this->standard_grading_coursemodule_elements()" 
+
 ADD: 
 
         /********************** >>BedCollCore Change ***********************/
