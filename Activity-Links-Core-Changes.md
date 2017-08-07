@@ -1,4 +1,4 @@
-## Moodle 3.3 - How to Create Criteria Activity Links When Creating Your Moodle Assignment
+### Moodle 3.3 - How to Create Criteria Activity Links When Creating Your Moodle Assignment
 
 In order to create criteria/activity links during the assignment creation process (and bypass the extra step of having to create the assignment first, then create the links), you will need to make some changes to your Moodle code, as described below:
 
@@ -20,6 +20,8 @@ ADD:
 
 
 
+
+
 FILE: /mod/assign/locallib.php
 
 LINE: 696  (just after the line which says "$DB->update_record('assign', $update)"
@@ -31,6 +33,8 @@ ADD:
         require_once $CFG->dirroot . '/blocks/gradetracker/hook.php';
         \gt_mod_hook_process($formdata->coursemodule, $this->get_course());
         /********************** End of BedCollCoreChange ***********************/
+
+
 
 
 
@@ -48,6 +52,8 @@ ADD:
 
 
 
+
+
 **Turnitin Assignments**
 
 FILE: /mod/turnitintooltwo/mod_form.php
@@ -60,6 +66,8 @@ ADD:
         require_once $CFG->dirroot . '/blocks/gradetracker/hook.php';
         \gt_mod_hook($mform, $this->_cm);
         /********************** End of BedCollCoreChange *******************/	
+
+
 
 
 
