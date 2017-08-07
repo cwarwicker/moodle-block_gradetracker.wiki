@@ -19,8 +19,7 @@ ADD:
         /********************** End of BedCollCoreChange *******************/
 
 
-
-
+***
 
 FILE: /mod/assign/locallib.php
 
@@ -35,7 +34,7 @@ ADD:
         /********************** End of BedCollCoreChange ***********************/
 
 
-
+***
 
 
 FILE: /mod/assign/locallib.php
@@ -51,7 +50,7 @@ ADD:
         /********************** End of BedCollCoreChange ***********************/
 
 
-
+***
 
 
 **Turnitin Assignments**
@@ -68,7 +67,7 @@ ADD:
         /********************** End of BedCollCoreChange *******************/	
 
 
-
+***
 
 
 FILE: /mod/turnitintooltwo/lib.php
@@ -82,3 +81,8 @@ ADD:
         require_once $CFG->dirroot . '/blocks/gradetracker/hook.php';
         \gt_mod_hook_process($turnitintooltwo->coursemodule, \gt_get_course($turnitintooltwo->course));
         /********************** End of BedCollCoreChange ***********************/
+***
+
+***
+
+***
