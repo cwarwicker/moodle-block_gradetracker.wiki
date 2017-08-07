@@ -1,4 +1,4 @@
-MOODLE 3.3
+# MOODLE 3.3
 
 In order to create criteria/activity links during the assignment creation process (and bypass the extra step of having to create the assignment first, then create the links), you will need to make some changes to your Moodle code, as described below:
 
@@ -7,7 +7,9 @@ In order to create criteria/activity links during the assignment creation proces
 **Assignments**
 
 FILE: /mod/assign/mod_form.php
+
 LINE: 191 (just before the line which says "$this->standard_grading_coursemodule_elements()"
+
 ADD:
 
         /********************** >>BedCollCore Change ***********************/
@@ -18,7 +20,9 @@ ADD:
 
 
 FILE: /mod/assign/locallib.php
+
 LINE: 696  (just after the line which says "$DB->update_record('assign', $update)"
+
 ADD:
 
         /********************** >>BedCollCoreChange ***********************/
@@ -30,7 +34,9 @@ ADD:
 
 
 FILE: /mod/assign/locallib.php
+
 LINE: 1275 (just after the line which says "$DB->update_record('assign', $update)"
+
 ADD:
 
         /********************** >>BedCollCoreChange ***********************/
@@ -44,7 +50,9 @@ ADD:
 **Turnitin Assignments**
 
 FILE: /mod/turnitintooltwo/mod_form.php
+
 LINE: 334 (just after the line which starts "$dateoptions = array('startyear', etc......)")
+
 ADD:
 
         /********************** >>BedCollCore Change ***********************/
@@ -55,7 +63,9 @@ ADD:
 
 
 FILE: /mod/turnitintooltwo/lib.php
+
 LINE: 293 (just before the line which says "return $id")
+
 ADD:
 
         /********************** >>BedCollCoreChange ***********************/
